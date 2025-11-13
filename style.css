@@ -1,0 +1,46 @@
+
+caption{
+background-color: rgb(7, 7, 68);
+color: white;
+font-size: 25px;
+
+}
+
+thead{
+background-color: rgb(113, 161, 224);
+text-align: left;
+color: black;
+
+}
+
+table{
+border: solid ; 
+border-collapse: collapse;
+margin: auto ;
+width: 80%;
+
+
+}
+
+
+
+tfoot{
+border-top: solid ;
+text-align: left;
+
+
+}
+
+td{
+text-align: right;
+padding-right: 10px;
+
+
+}
+
+
+.cim{
+text-align: left;
+
+}
+
